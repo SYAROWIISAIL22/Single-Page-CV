@@ -1,7 +1,5 @@
-# Tutorial
+# Single Page CV
 
-### clone the repository and run it in your text editor
+Project ini dibuat untuk submission roadmap.sh
 
-```
-https://github.com/SYAROWIISAIL22/Single-Page-CV.git
-```
+Project URL: https://roadmap.sh/projects/single-page-cv
